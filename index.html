@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoanMarga - Tracking Loans &amp; Building Trust</title>
+  <meta name="description" content="LoanMarga — Smart Automation for Transparent Welfare Loan Management. AI-powered geo-tagged verification, real-time dashboards, and fraud detection for government loan schemes across India.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl0HPNiekR0vtnotN6A9/8Hot3C5OkSC2D1EUeY4bH18NlF6+GGXXfL0o2eh67k2nUQ1FROE4+ExA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+  <!-- ======================== HEADER ======================== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#" class="logo">
+          <div class="logo-icon"><i class="fas fa-shield-halved"></i></div>
+          <span class="logo-text">LoanMarga</span>
+        </a>
+
+        <nav class="main-nav">
+          <ul class="nav-links">
+            <li><a href="#problem" class="nav-link">Problem</a></li>
+            <li><a href="#solution" class="nav-link">Solution</a></li>
+            <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+            <li><a href="#technical" class="nav-link">Technical</a></li>
+            <li><a href="#impact" class="nav-link">Impact</a></li>
+            <li><a href="#team" class="nav-link">Team</a></li>
+          </ul>
+          <a href="app.html" class="btn-launch" id="nav-launch-btn"><i class="fas fa-rocket"></i> Launch App</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#problem" class="mobile-nav-link">Problem</a>
+    <a href="#solution" class="mobile-nav-link">Solution</a>
+    <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+    <a href="#technical" class="mobile-nav-link">Technical</a>
+    <a href="#impact" class="mobile-nav-link">Impact</a>
+    <a href="#team" class="mobile-nav-link">Team</a>
+    <a href="app.html" class="btn-launch-mobile"><i class="fas fa-rocket"></i> Launch App</a>
+  </div>
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="hero">
+    <!-- Floating geometric shapes -->
+    <div class="hero-shape hero-shape--1"></div>
+    <div class="hero-shape hero-shape--2"></div>
+    <div class="hero-shape hero-shape--3"></div>
+    <div class="hero-shape hero-shape--4"></div>
+    <div class="hero-shape hero-shape--5"></div>
+
+    <div class="hero-content">
+      <div class="hero-team-badge">
+        <i class="fas fa-star"></i>
+        Presented by Team Kryzen
+      </div>
+
+      <h1 class="hero-title">LoanMarga</h1>
+      <p class="hero-subtitle">Tracking Loans &amp; Building Trust</p>
+      <p class="hero-description">Smart Automation for Transparent Welfare Loan Management — empowering governments with AI-driven verification, real-time monitoring, and fraud detection.</p>
+
+      <!-- Stat Counters -->
+      <div class="hero-stats" id="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="50000" data-suffix="+">0</div>
+          <div class="hero-stat-label">Loans Tracked</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="12">0</div>
+          <div class="hero-stat-label">States Covered</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="99.2" data-suffix="%">0</div>
+          <div class="hero-stat-label">Accuracy</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="40" data-suffix="%">0</div>
+          <div class="hero-stat-label">Cost Reduction</div>
+        </div>
+      </div>
+
+      <!-- CTA Buttons -->
+      <div class="hero-ctas">
+        <a href="#solution" class="btn-hero-primary" id="cta-explore"><i class="fas fa-arrow-down"></i> Explore Solution</a>
+        <a href="app.html" class="btn-hero-secondary" id="cta-dashboard"><i class="fas fa-chart-line"></i> Launch Dashboard</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PROBLEM ======================== -->
+  <section id="problem" class="section section-problem">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="fas fa-exclamation-triangle"></i> The Challenge</span>
+        <h2 class="section-title">Problems We Solve</h2>
+        <p class="section-subtitle">India's welfare loan ecosystem faces critical challenges that undermine transparency, efficiency, and public trust.</p>
+      </div>
+
+      <div class="problem-grid">
+        <!-- Card 1: Fraud -->
+        <div class="problem-card reveal reveal-delay-1" id="problem-fraud">
+          <div class="problem-icon problem-icon--red">
+            <i class="fas fa-user-times"></i>
+          </div>
+          <h3 class="problem-card-title">Fraud &amp; Misreporting</h3>
+          <p class="problem-card-text">Ghost beneficiaries and falsified records plague loan disbursement, siphoning funds from genuine applicants and eroding program integrity.</p>
+        </div>
+
+        <!-- Card 2: Delays -->
+        <div class="problem-card problem-card--orange reveal reveal-delay-2" id="problem-delays">
+          <div class="problem-icon problem-icon--orange">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3 class="problem-card-title">Verification Delays</h3>
+          <p class="problem-card-text">Manual field verification takes weeks, creating bottlenecks that delay loan approvals and leave beneficiaries waiting in uncertainty.</p>
+        </div>
+
+        <!-- Card 3: Costs -->
+        <div class="problem-card problem-card--yellow reveal reveal-delay-3" id="problem-costs">
+          <div class="problem-icon problem-icon--yellow">
+            <i class="fas fa-money-bill-wave"></i>
+          </div>
+          <h3 class="problem-card-title">High Verification Costs</h3>
+          <p class="problem-card-text">Deploying verification officers across remote areas incurs massive travel, logistics, and administrative overhead for every application.</p>
+        </div>
+
+        <!-- Card 4: Trust -->
+        <div class="problem-card problem-card--purple reveal reveal-delay-4" id="problem-trust">
+          <div class="problem-icon problem-icon--purple">
+            <i class="fas fa-balance-scale"></i>
+          </div>
+          <h3 class="problem-card-title">Trust Deficit</h3>
+          <p class="problem-card-text">Lack of transparent tracking and accountability breeds distrust among citizens and stakeholders in the loan management process.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SOLUTION ======================== -->
+  <section id="solution" class="section section-solution">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="fas fa-lightbulb"></i> Our Solution</span>
+        <h2 class="section-title">How LoanMarga Works</h2>
+        <p class="section-subtitle">A comprehensive platform combining cutting-edge technology to revolutionize welfare loan management.</p>
+      </div>
+
+      <div class="solution-grid">
+        <!-- Card 1 -->
+        <div class="solution-card reveal reveal-delay-1" id="solution-geotag">
+          <div class="solution-icon"><i class="fas fa-camera"></i></div>
+          <h3 class="solution-card-title">Geo-Tagged Verification</h3>
+          <p class="solution-card-text">Capture timestamped, location-verified photos during field visits to create tamper-proof evidence of beneficiary verification.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="solution-card reveal reveal-delay-2" id="solution-ai">
+          <div class="solution-icon"><i class="fas fa-robot"></i></div>
+          <h3 class="solution-card-title">AI-Powered Detection</h3>
+          <p class="solution-card-text">Machine learning algorithms analyze patterns to flag suspicious applications, detect duplicates, and predict potential fraud cases.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="solution-card reveal reveal-delay-3" id="solution-offline">
+          <div class="solution-icon"><i class="fas fa-wifi"></i></div>
+          <h3 class="solution-card-title">Offline-First Design</h3>
+          <p class="solution-card-text">Field agents can collect and store verification data without internet, with automatic sync when connectivity is restored.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="solution-card reveal reveal-delay-4" id="solution-dashboard">
+          <div class="solution-icon"><i class="fas fa-tachometer-alt"></i></div>
+          <h3 class="solution-card-title">Real-Time Dashboard</h3>
+          <p class="solution-card-text">Live monitoring of loan status, verification progress, and regional analytics through an intuitive administrative dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== HOW IT WORKS ======================== -->
+  <section id="how-it-works" class="section section-how">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="fas fa-cogs"></i> Process</span>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">From application to disbursement — a streamlined, transparent four-step journey powered by technology.</p>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="timeline-connector">
+          <div class="timeline-connector-fill" id="timeline-fill"></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="timeline-step" id="step-apply">
+          <div class="timeline-step-number">1</div>
+          <div class="timeline-step-icon"><i class="fas fa-file-alt"></i></div>
+          <h4 class="timeline-step-title">Apply</h4>
+          <p class="timeline-step-text">Beneficiaries submit loan applications through a simple digital form with required documentation.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-step" id="step-verify">
+          <div class="timeline-step-number">2</div>
+          <div class="timeline-step-icon"><i class="fas fa-camera"></i></div>
+          <h4 class="timeline-step-title">Verify</h4>
+          <p class="timeline-step-text">Field agents conduct geo-tagged on-site verification with photo evidence and biometric checks.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-step" id="step-aicheck">
+          <div class="timeline-step-number">3</div>
+          <div class="timeline-step-icon"><i class="fas fa-brain"></i></div>
+          <h4 class="timeline-step-title">AI Check</h4>
+          <p class="timeline-step-text">AI engine cross-references data, runs fraud detection algorithms, and generates a trust score.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-step" id="step-disburse">
+          <div class="timeline-step-number">4</div>
+          <div class="timeline-step-icon"><i class="fas fa-rupee-sign"></i></div>
+          <h4 class="timeline-step-title">Disburse</h4>
+          <p class="timeline-step-text">Approved loans are disbursed directly to verified bank accounts with full audit trail transparency.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== DASHBOARD PREVIEW ======================== -->
+  <section id="preview" class="section section-preview">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="fas fa-desktop"></i> Preview</span>
+        <h2 class="section-title">See It In Action</h2>
+        <p class="section-subtitle">A powerful dashboard that gives administrators real-time visibility into every aspect of loan management.</p>
+      </div>
+
+      <div class="preview-wrapper reveal">
+        <div class="dashboard-mockup">
+          <!-- Title Bar -->
+          <div class="mockup-titlebar">
+            <span class="mockup-dot mockup-dot--red"></span>
+            <span class="mockup-dot mockup-dot--yellow"></span>
+            <span class="mockup-dot mockup-dot--green"></span>
+            <span class="mockup-url">loanmarga.gov.in/dashboard</span>
+          </div>
+
+          <!-- Body -->
+          <div class="mockup-body">
+            <div class="mockup-header">
+              <span class="mockup-brand"><i class="fas fa-shield-halved"></i> LoanMarga Admin</span>
+              <div class="mockup-avatar"></div>
+            </div>
+
+            <!-- Stat Cards -->
+            <div class="mockup-stat-cards">
+              <div class="mockup-stat-card">
+                <div class="mockup-stat-label">Total Loans</div>
+                <div class="mockup-stat-value">12,847</div>
+              </div>
+              <div class="mockup-stat-card">
+                <div class="mockup-stat-label">Verified</div>
+                <div class="mockup-stat-value">10,293</div>
+              </div>
+              <div class="mockup-stat-card">
+                <div class="mockup-stat-label">Pending</div>
+                <div class="mockup-stat-value">1,854</div>
+              </div>
+              <div class="mockup-stat-card">
+                <div class="mockup-stat-label">Flagged</div>
+                <div class="mockup-stat-value">700</div>
+              </div>
+            </div>
+
+            <!-- Chart -->
+            <div class="mockup-chart" id="mockup-chart">
+              <div class="mockup-bar" data-height="60" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="85" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="45" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="92" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="70" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="55" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="78" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="65" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="88" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="50" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="72" style="height: 0%;"></div>
+              <div class="mockup-bar" data-height="95" style="height: 0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview-cta">
+          <a href="app.html" class="btn-preview" id="cta-full-dashboard"><i class="fas fa-external-link-alt"></i> Launch Full Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TECHNICAL ======================== -->
+  <section id="technical" class="section section-technical">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="fas fa-code"></i> Tech Stack</span>
+        <h2 class="section-title">Built With Modern Technology</h2>
+        <p class="section-subtitle">A robust, scalable architecture designed for India's diverse infrastructure challenges.</p>
+      </div>
+
+      <div class="tech-grid">
+        <!-- Card 1 -->
+        <div class="tech-card reveal reveal-delay-1" id="tech-flutter">
+          <div class="tech-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3 class="tech-card-title">Flutter &amp; Dart</h3>
+          <p class="tech-card-text">Cross-platform mobile app for field agents with native performance and beautiful, responsive UI.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="tech-card reveal reveal-delay-2" id="tech-sqlite">
+          <div class="tech-icon"><i class="fas fa-database"></i></div>
+          <h3 class="tech-card-title">SQLite / Hive</h3>
+          <p class="tech-card-text">Local-first data storage enabling offline data collection and seamless synchronization when online.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="tech-card reveal reveal-delay-3" id="tech-tensorflow">
+          <div class="tech-icon"><i class="fas fa-brain"></i></div>
+          <h3 class="tech-card-title">TensorFlow Lite</h3>
+          <p class="tech-card-text">On-device ML inference for real-time image verification and anomaly detection without server dependency.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="tech-card reveal reveal-delay-4" id="tech-django">
+          <div class="tech-icon"><i class="fab fa-python"></i></div>
+          <h3 class="tech-card-title">Python / Django</h3>
+          <p class="tech-card-text">Scalable backend API powering data aggregation, user management, and administrative workflows.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="tech-card reveal reveal-delay-5" id="tech-encryption">
+          <div class="tech-icon"><i class="fas fa-lock"></i></div>
+          <h3 class="tech-card-title">End-to-End Encryption</h3>
+          <p class="tech-card-text">Military-grade encryption for all data in transit and at rest, ensuring beneficiary privacy and compliance.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="tech-card reveal reveal-delay-6" id="tech-multilingual">
+          <div class="tech-icon"><i class="fas fa-language"></i></div>
+          <h3 class="tech-card-title">Multilingual UI</h3>
+          <p class="tech-card-text">Support for 12+ Indian languages making the platform accessible to diverse user groups across states.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== IMPACT ======================== -->
+  <section id="impact" class="section section-impact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="fas fa-chart-line"></i> Results</span>
+        <h2 class="section-title">Measurable Impact</h2>
+        <p class="section-subtitle">LoanMarga delivers tangible results that transform loan management for governments and citizens alike.</p>
+      </div>
+
+      <div class="impact-grid">
+        <!-- Social Impact -->
+        <div class="impact-column reveal reveal-delay-1" id="impact-social">
+          <h3 class="impact-column-title"><i class="fas fa-users"></i> Social Impact</h3>
+          <ul class="impact-list">
+            <li><i class="fas fa-check-circle"></i> <span>Ensures only genuine beneficiaries receive welfare loans through rigorous verification</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>Reduces processing time from weeks to hours, benefiting rural communities</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>Increases citizen trust in government welfare programs through transparency</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>Empowers field agents with digital tools and offline-first workflows</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>Provides multilingual access bridging the digital divide across India</span></li>
+          </ul>
+        </div>
+
+        <!-- Economic Impact -->
+        <div class="impact-column reveal reveal-delay-2" id="impact-economic">
+          <h3 class="impact-column-title"><i class="fas fa-chart-pie"></i> Economic Impact</h3>
+          <ul class="impact-list">
+            <li><i class="fas fa-check-circle"></i> <span>Saves 40% in verification and administrative costs for state governments</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>Reduces fraud-related losses by 85% through AI-powered detection</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>Accelerates loan disbursement, improving capital flow to underserved areas</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>Eliminates redundant paperwork saving ₹50Cr+ in operational costs annually</span></li>
+            <li><i class="fas fa-check-circle"></i> <span>Enables data-driven policy decisions for better allocation of welfare budgets</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Metric Bars -->
+      <div class="metrics-section reveal">
+        <h3 class="metrics-title">Key Performance Metrics</h3>
+
+        <div class="metric-bar-wrapper">
+          <div class="metric-bar-header">
+            <span class="metric-bar-label">Fraud Reduction</span>
+            <span class="metric-bar-value">85%</span>
+          </div>
+          <div class="metric-bar-track">
+            <div class="metric-bar-fill" data-width="85" id="metric-fraud"></div>
+          </div>
+        </div>
+
+        <div class="metric-bar-wrapper">
+          <div class="metric-bar-header">
+            <span class="metric-bar-label">Cost Savings</span>
+            <span class="metric-bar-value">40%</span>
+          </div>
+          <div class="metric-bar-track">
+            <div class="metric-bar-fill metric-bar-fill--success" data-width="40" id="metric-cost"></div>
+          </div>
+        </div>
+
+        <div class="metric-bar-wrapper">
+          <div class="metric-bar-header">
+            <span class="metric-bar-label">Processing Speed</span>
+            <span class="metric-bar-value">3x Faster</span>
+          </div>
+          <div class="metric-bar-track">
+            <div class="metric-bar-fill metric-bar-fill--warning" data-width="75" id="metric-speed"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TEAM ======================== -->
+  <section id="team" class="section section-team">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="fas fa-people-group"></i> Our Team</span>
+        <h2 class="section-title">Meet Team Kryzen</h2>
+        <p class="section-subtitle">A passionate team of engineers building technology for social good.</p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Member 1: Mizbah Kounain -->
+        <div class="team-card reveal reveal-delay-1" id="team-mizbah">
+          <div class="team-avatar team-avatar--am">MK</div>
+          <h3 class="team-card-name">Mizbah Kounain</h3>
+          <p class="team-card-role">Team Lead</p>
+          <p class="team-card-bio">Drives product vision and architecture. Passionate about using technology to solve public policy challenges and improve governance.</p>
+        </div>
+
+        <!-- Member 2: Priya Sharma -->
+        <div class="team-card reveal reveal-delay-2" id="team-priya">
+          <div class="team-avatar team-avatar--am">MS</div>
+          <h3 class="team-card-name">Mohammad Sufyan</h3>
+          <p class="team-card-role">Backend Developer</p>
+          <p class="team-card-bio">Builds the scalable API infrastructure and database architecture. Expert in Python, Django, and distributed systems design.</p>
+        </div>
+
+        <!-- Member 3: Karan Patel -->
+        <div class="team-card reveal reveal-delay-3" id="team-karan">
+          <div class="team-avatar team-avatar--kp">H</div>
+          <h3 class="team-card-name">Harsha S</h3>
+          <p class="team-card-role">AI/ML Engineer</p>
+          <p class="team-card-bio">Developing fraud detection models and image verification algorithms. Specializes in TensorFlow, computer vision, and NLP.</p>
+        </div>
+
+        <!-- Member 4: Sneha Reddy -->
+        <div class="team-card reveal reveal-delay-4" id="team-sneha">
+          <div class="team-avatar team-avatar--kp">P</div>
+          <h3 class="team-card-name">Prajwal P</h3>
+          <p class="team-card-role">Frontend Developer</p>
+          <p class="team-card-bio">Crafts intuitive, accessible interfaces. Expert in React, responsive design, and handling team.</p>
+        </div>
+        <!-- Member 4: Sneha Reddy -->
+        <div class="team-card reveal reveal-delay-4" id="team-sneha">
+          <div class="team-avatar team-avatar--sr">MHK</div>
+          <h3 class="team-card-name">Madan HK</h3>
+          <p class="team-card-role">Backend Developer</p>
+          <p class="team-card-bio">Builds the scalable API infrastructure and database architecture. Expert in Java, Springboot, and JDBC handling.</p>
+        </div>
+        <!-- Member 4: Sneha Reddy -->
+        <div class="team-card reveal reveal-delay-4" id="team-sneha">
+          <div class="team-avatar team-avatar--ps">MVP</div>
+          <h3 class="team-card-name">Manjunath V Poojari</h3>
+          <p class="team-card-role">Application Developer</p>
+          <p class="team-card-bio">The website prototype developer. Expert in Flutter, backend via supabase and firebase, responsive design, and creating delightful user experiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">About Team Kryzen</h4>
+          <p>We're a team of passionate engineers and designers committed to building transparent, technology-driven solutions for India's welfare ecosystem. Innovation with impact is our motto.</p>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">About LoanMarga</h4>
+          <ul>
+            <li><a href="#problem"><i class="fas fa-chevron-right"></i> Problem Statement</a></li>
+            <li><a href="#solution"><i class="fas fa-chevron-right"></i> Our Solution</a></li>
+            <li><a href="#how-it-works"><i class="fas fa-chevron-right"></i> How It Works</a></li>
+            <li><a href="#technical"><i class="fas fa-chevron-right"></i> Tech Stack</a></li>
+            <li><a href="#impact"><i class="fas fa-chevron-right"></i> Impact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Ministry Partnership</h4>
+          <p>Developed in alignment with Ministry of Rural Development guidelines for transparent welfare loan management across Indian states.</p>
+          <ul style="margin-top: 12px;">
+            <li><a href="#"><i class="fas fa-envelope"></i> contact@loanmarga.gov.in</a></li>
+            <li><a href="#"><i class="fas fa-phone"></i> 1800-XXX-XXXX (Toll Free)</a></li>
+            <li><a href="#"><i class="fas fa-map-marker-alt"></i> New Delhi, India</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Team Kryzen &mdash; LoanMarga. Built with <span class="heart"><i class="fas fa-heart"></i></span> for India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>

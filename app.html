@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoanMarga - Web Application</title>
+  <!-- Font Awesome 6.4.0 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl0HPNiekR0vtnotN6A9/8Hot3C5OkSC2D1EUeY4bH18NlF6+GGXXfL0o2eh67k2nUQ1FROE4+ExA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <i class="fas fa-shield-halved"></i>
+        <span class="sidebar-logo-text">LoanMarga</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#dashboard" class="nav-item active" data-page="dashboard">
+          <i class="fas fa-chart-pie"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="#loans" class="nav-item" data-page="loans">
+          <i class="fas fa-file-invoice-dollar"></i>
+          <span>Loans</span>
+        </a>
+        <a href="#apply" class="nav-item" data-page="apply">
+          <i class="fas fa-plus-circle"></i>
+          <span>New Application</span>
+        </a>
+        <a href="#verify" class="nav-item" data-page="verify">
+          <i class="fas fa-user-check"></i>
+          <span>Verification</span>
+        </a>
+        <a href="#reports" class="nav-item" data-page="reports">
+          <i class="fas fa-chart-bar"></i>
+          <span>Reports</span>
+        </a>
+        <a href="#settings" class="nav-item" data-page="settings">
+          <i class="fas fa-sliders"></i>
+          <span>Settings</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <div class="user-avatar">AO</div>
+          <div class="user-info">
+            <span class="user-name">Admin Officer</span>
+            <span class="user-role">State Agency</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Top Bar -->
+      <header class="topbar" id="topbar">
+        <div class="topbar-left">
+          <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle Sidebar">
+            <i class="fas fa-bars"></i>
+          </button>
+          <div class="breadcrumb" id="breadcrumb">Dashboard</div>
+        </div>
+        <div class="topbar-right">
+          <div class="search-box" id="searchBox">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search..." id="globalSearch">
+          </div>
+          <div class="topbar-actions">
+            <button class="btn-icon notification-btn" id="notifBtn" aria-label="Notifications">
+              <i class="fas fa-bell"></i>
+              <span class="notif-badge" id="notifBadge"></span>
+            </button>
+            <button class="btn-icon theme-toggle" id="themeToggle" title="Toggle Theme" aria-label="Toggle Theme">
+              <i class="fas fa-moon"></i>
+            </button>
+            <a href="index.html" class="btn-icon" title="Back to Landing" aria-label="Landing Page">
+              <i class="fas fa-home"></i>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Notification Dropdown -->
+      <div class="notification-dropdown" id="notifDropdown"></div>
+
+      <!-- Page Content -->
+      <div class="page-content" id="pageContent">
+        <!-- Content dynamically injected here by routers -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal Overlay -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-container" id="modalContainer"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Javascript Source Files -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/loans.js"></script>
+  <script src="js/verification.js"></script>
+</body>
+</html>
